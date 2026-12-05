@@ -1,0 +1,10 @@
+{
+  "id": "personal-gym-log",
+  "name": "Personal Gym Log",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Interactive gym notes with muscle selection, collapsible exercises and set logging. Works offline on desktop and mobile.",
+  "author": "asszucs",
+  "authorUrl": "https://github.com/asszucs",
+  "isDesktopOnly": false
+}

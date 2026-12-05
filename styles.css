@@ -1,0 +1,25 @@
+.personal-gym-log { box-sizing: border-box; width: 100%; max-width: 860px; border: 1px solid var(--background-modifier-border); border-radius: 12px; padding: 18px; margin-block: 16px; }
+.personal-gym-log .gym-heading { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 18px; }
+.personal-gym-log .gym-heading strong { color: var(--text-accent); letter-spacing: .08em; }
+.personal-gym-log .gym-status, .personal-gym-log .gym-hint { color: var(--text-muted); font-size: .85em; }
+.personal-gym-log .gym-fields { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
+.personal-gym-log .gym-fields > label { flex: 1 1 180px; }
+.personal-gym-log label { display: block; font-size: .9em; font-weight: 500; }
+.personal-gym-log label[hidden] { display: none; }
+.personal-gym-log input, .personal-gym-log select, .personal-gym-log textarea { display: block; width: 100%; max-width: 100%; min-width: 0; margin-top: 6px; font-size: 16px; min-height: 42px; }
+.personal-gym-log textarea { resize: vertical; }
+.personal-gym-log .gym-exercise { border: 1px solid var(--background-modifier-border); border-radius: 9px; margin-block: 12px; overflow: hidden; }
+.personal-gym-log summary { padding: 13px 15px; cursor: pointer; font-weight: 600; background: var(--background-secondary); }
+.personal-gym-log .gym-exercise-body { padding: 14px; }
+.personal-gym-log .gym-sets { width: 100%; table-layout: fixed; margin-block: 14px; border-collapse: collapse; }
+.personal-gym-log .gym-sets th, .personal-gym-log .gym-sets td { padding: 5px 4px; text-align: left; border: 0; border-bottom: 1px solid var(--background-modifier-border); }
+.personal-gym-log .gym-sets th { font-size: .78em; font-weight: 500; color: var(--text-muted); }
+.personal-gym-log .gym-sets th:first-child { width: 34px; }
+.personal-gym-log .gym-sets input, .personal-gym-log .gym-sets select { margin: 0; padding: 5px; }
+.personal-gym-log button { min-height: 42px; padding: 8px 14px; color: var(--text-accent); }
+@media (max-width: 480px) {
+  .personal-gym-log { padding: 10px; }
+  .personal-gym-log .gym-exercise-body { padding: 9px; }
+  .personal-gym-log .gym-fields > label { flex-basis: 100%; }
+  .personal-gym-log .gym-sets th, .personal-gym-log .gym-sets td { padding-inline: 2px; }
+}
